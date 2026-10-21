@@ -11,7 +11,7 @@ The table below represents which port mode can interact with others and can form
 - If the switch uses DTP protocol to form a trunk with other switches, you can disable trunk negotiating by simply typing `swtichport nonegotiate` 
 ## VTP (VLAN Trunking Protocol)
 
-VTP allows you to configure VLANs on a central VTP server switch, do the other switches (VTP clients) can synchronize their VLAN database to the server.It is recommended that you do not use it.
+VTP allows you to configure VLANs on a central VTP server switch, so other switches (VTP clients) can synchronize their VLAN database to the server. It is recommended that you do not use it.
 
 There are 3 VTP modes:  server, client, transparent
 

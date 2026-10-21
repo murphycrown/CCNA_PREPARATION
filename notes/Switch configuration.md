@@ -30,9 +30,8 @@ Image below shows the output of `show interface status` command in switches.
 	
 3. Specify the interface you want to configure by using `interface [interface_name]0/[number]`
 
-4. set `speed [max-speed]`.`[max-speed]` value can change depending on the cable, but you can check the maximum speed by simply typing `speed?`
+4. set `speed [max-speed]`.`[max-speed]` value can change depending on the cable, but you can check the maximum speed by simply typing `speed ?`
 
 5. Now, we want our interface to be capable of transmitting and receiving data at the same time.We use `duplex full` command to establish full-duplex transmission.
 
 6. Finally, assign a description to the interface to remember which device it is connected.Use `description [device_name]` to keep it simple and understandable.
-7. 

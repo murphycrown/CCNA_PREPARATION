@@ -24,7 +24,7 @@ UTP (Unshielded Twisted Pair)  cables have no metallic shields which can make th
 	2. **Crossover** cables don't connect one pain straight to the same pin on the other end.They connect pin 1 to pin 3 and pin 2 to pin 6.They are used for connecting devices that use same pins for transmitting and receiving data.
 - **Full-Duplex transmission** means that both device can send and receive data at the same time.
 ##### AUTO MDI-X
-Even though, it is important to use the right cable while connecting devices, modern devices solve this problem by adopting a feature called AUTO MDI-X.AUTO MDI-X allows devices to detect which pins their neighbor transmitting data on and adjust which pins they use to transmit ans receive data.So, if we connect two switches that support AUTO MDI-X with straight-through copper cable, they can communicate with each other without any issue.
+Even though, it is important to use the right cable while connecting devices, modern devices solve this problem by adopting a feature called AUTO MDI-X.AUTO MDI-X allows devices to detect which pins their neighbor transmitting data on and adjust which pins they use to transmit and receive data.So, if we connect two switches that support AUTO MDI-X with straight-through copper cable, they can communicate with each other without any issue.
 #### 1000BASE-T AND 10GBASE-T
 1000BASE-T and 10GBASE-T cables use all 4 pairs to transmit and receive data.The pins are paired as follows: 1 and 2, 3 and 6 ,4 and 5, 7 and 8.In Gigabit Ethernet and 10 Gigabit Ethernet cables each pair is bidirectional meaning they are not specifically dedicated for receiving or transmitting data.That's what enables them to operate in much higher speed.
 ### Fiber-Optic cables
@@ -38,8 +38,8 @@ Fiber-Optic cables send lights over glass fibers.They have two connector in each
 - Instead of using RJ-45 ports, Fiber-optic cables use SFP(Small Form-Factor Pluggable) ports .
 There are two types of fiber-optic cables: single-mode and multimode.
 #### Multimode fiber-optic cables
-* In Multimode cables, diameter of fiberglass core is wider than single-mode cables.It allows multiple angles(modes) of light waves to enter the core
-- the length of multimode cables are longer than UTP cables ,but shorter than single-mode cables.
+* In Multimode cables, diameter of fiberglass core is wider than single-mode cables.It allows multiple angles(modes) of light waves to enter the core.
+- The length of multimode cables are longer than UTP cables ,but shorter than single-mode cables.
 - They are cheaper than single-mode fiber due to cheaper LED-based SFP transmitters.
 #### Single-Mode fiber-optic cables
 - Fiberglass core diameter is narrower than multimode fibers.

@@ -1,6 +1,6 @@
 CLI refers to the Command-line interface.It is the interface you use to configure Cisco devices.There is also an alternative called GUI for users who don't want to use commands for configuration.GUI stands for Graphical User Interface and it allows user to use buttons or input fields over commands.Even though, the  GUI is simpler than CLI , it is best practice to learn CLI for advanced configurations.
 
-For setting up physical devices, network engineers usually use console ports to enter the CLI. They use **rollover cables** to connect to a Cisco device via RJ-45 console port.After plugging the cable in you need terminal emulator, in order to open the CLI. You can choose popular choices, such as [Putty](https://putty.org/index.html) .
+For setting up physical devices, network engineers usually use console ports to enter the CLI. They use **rollover cables** to connect to a Cisco device via RJ-45 console port.After plugging the cable in, you need terminal emulator, in order to open the CLI. You can choose popular choices, such as [Putty](https://putty.org/index.html) .
 
 ## Inside the CLI
 ### User EXEC Mode
@@ -42,7 +42,7 @@ Global Configuration mode gives you an ability to change network configurations 
 ![[show_running-config_output.png]]
 - **7** shows that it uses Cisco's proprietary encryption algorithm. 
 
-- Even though `service password-encryption` command stores passwords encrypted, it is not the best practice ,because these ciphers can be reversed within seconds.However, we can use secrets to increase the level of security.Simply setting the passwords by using `enable secret` command we can make sure that out password is stored more securely.Here is the running-config file when we implement these features.
+- Even though `service password-encryption` command stores passwords encrypted, it is not the best option ,because these ciphers can be reversed within seconds.However, we can use secrets to increase the level of security.Simply setting the passwords by using `enable secret` command we can make sure that our password is stored more securely.Here is the running-config file after we implement these features.
 
 ![[show_running_config_output_secret.png]]
 - **5** means that it uses MD5 encryption algorithm. MD5 algorithm itself is not entirely secure according to NIST (National Institute of Standards and Technologies) due to the number of collisions, but it's much more secure than using cisco's default encryption algorithm.

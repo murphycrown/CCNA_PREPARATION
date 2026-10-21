@@ -27,6 +27,6 @@ frame contains  L3 PDU - a packet as its payload.Let's take a look at the how th
 	- **Length** : 4 bytes
 
 
-- Even though the **Preamble** and **SFD** fields send with every Ethernet header, they usually not considered as part of it.the Ethernet header consists of three fields: **Destination**, **Source**, **Type/Length**.Therefore, the size of the ethernet header + ethernet trailer is 18 bytes.
+- Even though the **Preamble** and **SFD** fields are sent with every Ethernet header, they usually not considered as part of it.the Ethernet header consists of three fields: **Destination**, **Source**, **Type/Length**.Therefore, the size of the ethernet header + ethernet trailer is 18 bytes.
 
 - The minimum size of an Ethernet frame (Ether header+payload+Ethernet trailer) is 64 bytes.Thus, the minimum size of the L3 PDU (packet) is 46 bytes.However if you send a packet that is less than 46 bytes , padding bytes (zeros) are added to maintain the balance.

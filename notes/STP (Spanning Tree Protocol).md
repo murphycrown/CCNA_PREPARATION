@@ -49,7 +49,7 @@ Each interface in the network has an associated STP cost:
 | 100 Mbps | 19       |
 | 1 Gbps   | 4        |
 | 10 Gbps  | 2        |
-7. If the switch's interfaces has the same cost switch will choose the interface connected to the switch with lowest **Bridge ID**. 
+7. If the switch's interfaces has the same cost, the switch will choose the interface connected to the switch with the lowest **Bridge ID**. 
 8. If the **Bridge ID** also same, then it chooses the port connected to the interface in the neighbor switch with the lowest port ID.
 Each interface of a switch has default STP **port ID** consists of port priority of 128 and a unique port number.
 
@@ -64,7 +64,7 @@ Each interface of a switch has default STP **port ID** consists of port priority
 - `show spanning-tree` shows the port states for each VLAN. You can even specify a VLAN number.
 	![[show_spanning_tree.png]]
 
-	- **Spanning tree enables protocol** means that we are using the classic STP (actually it is Cisco's PVST, but it means it is in a classic mode rather than newer Rapid STP).
+	- **Spanning tree enabled protocol ieee** means that we are using the classic STP (actually it is Cisco's PVST, but it means it is in a classic mode rather than newer Rapid STP).
 	- **Root ID** displays the information about the root bridge of this spanning tree.
 	- **Bridge ID** displays the information about this switch.
 

@@ -19,4 +19,4 @@ Summary of IPv4 address classes based on their first octet binary structure and 
 - If an IP address belongs to the **127.x.x.x network range**, those are called loopback addresses. These addresses are used for defining local hosts and are usually used for checking if the TCP/IP stack works properly.
 
 - To calculate the maximum number of the hosts per Network:
-For network address **x.x.x.x/n** the maximum number of hosts is calculated as follows: $$ 2^n - 2$$
+For network address **x.x.x.x/n** the maximum number of hosts is calculated as follows: $$ 2^{32-n} - 2$$
