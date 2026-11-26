@@ -44,7 +44,7 @@ BPDU Guard puts the port in a **ErrDisable** state and disables it immediately.
 		![[errdisable_recovery_cause_bpduguard.png]]
 ## STP BPDU FILTER
 
-As we know from the STP, the switch keep sending BPDUs to a device even if it is an host device.This is completely unnecessary , and it uses bandwidth and processing power even if it is minimal.In addition, BPDUs contains information about our LAN topology, so it is a big problem in terms of security.We use a feature called **BPDU Filter** to prevent an interface from sending BPDUs.
+As we know from the STP, the switch keep sending BPDUs to a device even if it is an host device.This is completely unnecessary, and it uses bandwidth and processing power even if it is minimal.In addition, BPDUs contains information about our LAN topology, so it is a big problem in terms of security.We use a feature called **BPDU Filter** to prevent an interface from sending BPDUs.
 - Unlike BPDU Guard, it doesn't disables the port when it receives a BPDU.
 
 - **BPDU filter** can be enabled in two ways:

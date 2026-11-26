@@ -28,7 +28,7 @@ OSPF (Open Shortest Path First) is an IGP link state protocol.It uses SPF(Shorte
 
 7. Use `show ip ospf interface [interface-name]/brief` to see the current OSPF settings on the interface.
 
-8. Use `auto-cost refernce-bandwidth [bandwidth]` to change the default **reference bandwidth**.
+8. Use `auto-cost reference-bandwidth [bandwidth]` to change the default **reference bandwidth**.
 
 9. Use `ip ospf cost [number]` to change the OSPF cost of an interface.
 

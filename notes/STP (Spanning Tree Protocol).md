@@ -93,7 +93,7 @@ Each interface of a switch has default STP **port ID** consists of port priority
 
 ![[stp_port_settings.png]]
 
-- **cost** gives us an opportunity to change the default cost of the interface.We use this device to change the selection process of blocking and designated ports and it ranges from 200 million.
+- **cost** gives us an opportunity to change the default cost of the interface.We use this command to change the selection process of blocking and designated ports and it ranges from 200 million.
 - **port-priority** also act as a tie-breaker like cost field in the selection of blocking and designated ports.We can manually configure it by using the command that is shown above.It ranges from 0 to 240 (default value is 128 ).
 
 ## STP Port States

@@ -29,7 +29,7 @@ Instead of manually configuring routes, we can configure a Dynamic Routing proto
 | EIGRP                   | 90     | Internal BGP (iBGP)     | 200    |
 | IGRP                    | 100    | Unusable route          | 255    |
 | OSPF                    | 110    |                         |        |
-2. **Metric** determines the cost of reaching the route ( like in the STP).All protocols use different metrics to find the total cost. Lower cost is preferred.
+2. **Metric** determines the cost of reaching the route ( like in the STP ). All protocols use different metrics to find the total cost. Lower cost is preferred.
 
 | IGP       | Metric                                         | Explanation                                                                                                                                                                    |
 | :-------- | :--------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
