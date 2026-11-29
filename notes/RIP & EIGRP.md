@@ -45,7 +45,7 @@
 
 ## EIGRP (Enhanced Interior Gateway Routing Protocol)
 
-- EIGRP was Cisco proprietary, but Cisco has published online ,so other vendors can implement it on their equipment.
+- EIGRP was Cisco proprietary, but Cisco has published online, so other vendors can implement it on their equipment.
 - Considered as an advanced or hybrid distance vector routing protocol.
 - Much faster than RIP to reacting changes in the network.
 - Does not have the 15 **hop count** limit of RIP.

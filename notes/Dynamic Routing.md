@@ -33,7 +33,7 @@ Instead of manually configuring routes, we can configure a Dynamic Routing proto
 
 | IGP       | Metric                                         | Explanation                                                                                                                                                                    |
 | :-------- | :--------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **RIP**   | Hop count                                      | Each router in the path counts as one 'hop'. The total metric is the total number of hops to the destination. **Links of all speeds are equal.**                               |
+| **RIP**   | Hop count                                      | Each router in the path counts as one 'hop'. The total metric is the total number of hops to the destination. **Speed of all links is equal.**                                 |
 | **EIGRP** | Metric based on bandwidth & delay (by default) | Complex formula that can take into account many values. By default, the bandwidth of the **slowest link in the route** and the total delay of all links in the route are used. |
 | **OSPF**  | Cost                                           | The cost of each link is calculated based on bandwidth. The total metric is the total cost of each link in the route.                                                          |
 | **IS-IS** | Cost                                           | The total metric is the total cost of each link in the route. The cost of each link is **not** automatically calculated by default. All links have a cost of 10 by default.    |
