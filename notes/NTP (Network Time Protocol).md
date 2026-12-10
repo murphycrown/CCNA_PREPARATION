@@ -28,16 +28,16 @@ Cisco devices can operate in three NTP modes:
 - `clock update-calendar` matches the calendar(hardware) to the time of the clock(software).
 - `clock read-calendar` matches the clock(software) to the time of the calendar(hardware).
 - `clock timezone {timezone-name} {hour} [minutes]` creates the timezone and set how many times it is ahead of the UTC.
-- `clock summer-time {timezone-name} {recurring | data}  {wwek-number-to-start} {weekday-to-start} {starting-month-name} {time(ex. 02:20)} {week-number-to-end} {weekday-to-end} {ending-month-name} {ending-time}` to configure Daylight Saving time aka Summer  Time.
+- `clock summer-time {timezone-name} {recurring | data}  {wwek-number-to-start} {weekday-to-start} {starting-month-name} {time(ex. 02:20)} {week-number-to-end} {weekday-to-end} {ending-month-name} {ending-time}` to configure Daylight Saving time aka Summer Time.
 ## NTP Configuration
 - `ntp server {ip-address} [prefer]` configures the NTP server.
 - `show ntp associations` displays all the NTP servers that are configured.
 - `show ntp status` shows the current status of the **NTP** as the name implies.
-- **NTP** doesn't updates the calendar (hardware clock). You should manually type `clock update calendar` to match the software clock.
+- **NTP** doesn't updates the calendar (hardware clock). You should manually type `clock update-calendar` to match the software clock.
 - `ntp source {interface-name}` sets the NTP to send all the NTP messages from the configured interface.
 - `npt master [stratum-number]` configures the device as the NTP server even if there is no other **NTP servers** to sync to.
 	- An **NTP client** can also act as an **NTP servers** if it is syncing its time with another **NTP server**.But, what if there is no **NTP server** for a network device to synchronize its clock.In this situation, we use **ntp master** command to configure this network device as the **NTP server**.
-	- The default stratum of the `ntp master` command is 8
+	- The default stratum of the `ntp master` command is 8.
 - `ntp peer {ip-address}` enables the **Symmetric Active Mode**.
 
 ## Configuring NTP Authentication
